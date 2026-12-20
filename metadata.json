@@ -1,0 +1,6 @@
+{
+  "name": "Sama Anime",
+  "description": "Découvrez les tendances animés, recherchez par genre, consultez synopsis, scores et bandes-annonces via l'API Jikan, et sauvegardez vos favoris localement.",
+  "requestFramePermissions": [],
+  "capabilities": []
+}
